@@ -1,0 +1,84 @@
+body{
+    display: flex;
+    flex-direction: column;
+}
+iframe{
+    width: 70%;
+    height: 300%;
+}
+a{
+    display: flex;
+    color: black;
+    text-decoration: none;
+    height: 100%;
+    width: 25%;
+}
+a:hover{
+    text-decoration: dashed;
+    transition: 0.5s;
+    color:  rgb(216, 184, 0);
+}
+#cabecalho{
+    background-color:rgb(216, 184, 0) ;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 10%;
+}
+.obj_cab{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+.obj_cab:hover{
+    background-color: white;
+}
+#container_1{
+    display: flex;
+    flex-direction: row;
+    height: 40%;
+    width: 100%;
+
+}
+#container_1_image{
+    width: 50%;
+    height: 100%;
+}
+#container_1_transition{
+    border: solid 10px white;
+    width: 35%;
+}
+#container_1_sidebar{
+    display: flex;
+    width: 15%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(192, 192, 192);
+}
+.sidebar_element{
+    border-bottom : solid gray ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sidebar_element:hover{
+    transition: 0.5s;
+    color: rgb(216, 184, 0);;
+    border-bottom: solid rgb(68, 68, 68);
+    background-color: gray;
+}
+#container_2{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+}
